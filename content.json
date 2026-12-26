@@ -1,0 +1,1476 @@
+{
+ "format": 1,
+ "version": 1,
+ "updated": "2026-12-26T00:00:00Z",
+ "site": {
+  "name": "K3ni",
+  "url": "https://k3ni-portfolio.vercel.app/",
+  "title": "K3ni, brands, websites and motion by Kenny",
+  "description": "Kenny designs brands, websites and motion as K3ni. See SCIRYLYM, VK Studio, PEELO and Veylo, with the films and brand guides behind each one.",
+  "share": {
+   "src": "m/share.jpg",
+   "alt": ""
+  },
+  "email": "k3nnyj3ns@gmail.com",
+  "whatsapp": "+234 708 960 9891",
+  "instagram": "",
+  "linkedin": "",
+  "behance": "",
+  "accent": "#E8432E",
+  "paper": "#F4F2EE",
+  "ink": "#141414",
+  "opening": true
+ },
+ "tags": [
+  {
+   "id": "real",
+   "name": "Real brand",
+   "color": "#1F8A4C"
+  },
+  {
+   "id": "concept",
+   "name": "Concept",
+   "color": "#7A4FD0",
+   "caption": true
+  },
+  {
+   "id": "self",
+   "name": "Self-initiated",
+   "color": "#1769E0"
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing project",
+   "color": "#F2A516"
+  },
+  {
+   "id": "live",
+   "name": "Live",
+   "color": "#12A5A0"
+  }
+ ],
+ "projects": [
+  {
+   "id": "scirylym",
+   "file": "scirylym.html",
+   "name": "SCIRYLYM",
+   "kind": "Clothing brand and shop",
+   "tags": [
+    "self"
+   ],
+   "year": "2026",
+   "scope": "Brand identity, brand guide, shop website, launch film",
+   "link": "https://scirylym.vercel.app",
+   "lead": "A self-initiated clothing project for an artist.",
+   "about": "SCIRYLYM is a self-initiated clothing project for an artist. Drop 01 is six hoodies in three lines: SMYL, Fade and Core. The identity stays black and white, so the only colour on the page comes from the clothes.",
+   "hidden": false,
+   "seoTitle": "SCIRYLYM, clothing brand and shop | K3ni",
+   "seoText": "A self-initiated clothing project for an artist: identity, brand guide, shop website and launch film.",
+   "peek": {
+    "src": "m/scirylym-3-smyl-bone.webp",
+    "alt": "Bone hoodie from the back, with black patchwork"
+   },
+   "peekShape": "tall",
+   "cover": {
+    "src": "m/scirylym-6-embroidery.webp",
+    "alt": "The SCIRYLYM wordmark stitched on bone fleece"
+   },
+   "coverRatio": "16/9",
+   "sections": [
+    {
+     "id": "sci-1",
+     "type": "idea",
+     "text": "Quiet front, loud back: a small stitched name on the chest and raised patchwork across the back."
+    },
+    {
+     "id": "sci-2",
+     "type": "reel",
+     "heading": "The film",
+     "look": "solo",
+     "clips": [
+      {
+       "video": {
+        "src": "m/scirylym-loop.mp4",
+        "poster": "m/film-scirylym-poster-1.webp",
+        "full": "m/scirylym-web.mp4"
+       },
+       "title": "Drop 01 launch film",
+       "small": "32 seconds",
+       "button": "Play with sound"
+      }
+     ]
+    },
+    {
+     "id": "sci-3",
+     "type": "pics",
+     "items": [
+      {
+       "image": {
+        "src": "m/scirylym-1-side.webp",
+        "alt": "SMYL hoodie in bone, side view"
+       },
+       "caption": "SMYL hoodie in bone, side view",
+       "place": [
+        1,
+        5,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/scirylym-2-smyl-black.webp",
+        "alt": "SMYL hoodie in black, back"
+       },
+       "caption": "SMYL hoodie in black, back",
+       "place": [
+        9,
+        4,
+        22,
+        "pr"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/scirylym-4-full-look.webp",
+        "alt": "Core hoodie in black, full look"
+       },
+       "caption": "Core hoodie in black, full look",
+       "place": [
+        3,
+        3,
+        0,
+        "pl"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/scirylym-7-site-home.webp",
+        "alt": "Shop home page"
+       },
+       "caption": "Shop home page",
+       "place": [
+        7,
+        6,
+        10,
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sci-4",
+     "type": "guide",
+     "heading": "Brand guide",
+     "items": [
+      {
+       "image": {
+        "src": "m/scirylym-guide-1.webp",
+        "alt": "Brand guide: Cover"
+       },
+       "caption": "Cover"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-2.webp",
+        "alt": "Brand guide: The wordmark, black and white"
+       },
+       "caption": "The wordmark, black and white"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-3.webp",
+        "alt": "Brand guide: Interface neutrals and fabric colours"
+       },
+       "caption": "Interface neutrals and fabric colours"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-4.webp",
+        "alt": "Brand guide: Anton for headlines, Instrument Sans for the rest"
+       },
+       "caption": "Anton for headlines, Instrument Sans for the rest"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-5.webp",
+        "alt": "Brand guide: How the clothes are shown"
+       },
+       "caption": "How the clothes are shown"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-6.webp",
+        "alt": "Brand guide: The idea: quiet front, loud back"
+       },
+       "caption": "The idea: quiet front, loud back"
+      },
+      {
+       "image": {
+        "src": "m/scirylym-guide-7.webp",
+        "alt": "Brand guide: The wordmark at full width"
+       },
+       "caption": "The wordmark at full width"
+      }
+     ],
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "name": "Black",
+       "hex": "#000000"
+      },
+      {
+       "name": "Fog",
+       "hex": "#F0F0F0"
+      },
+      {
+       "name": "Raspberry",
+       "hex": "#C45367"
+      },
+      {
+       "name": "Forest",
+       "hex": "#0E3E20"
+      },
+      {
+       "name": "Bone",
+       "hex": "#ECE8E2"
+      },
+      {
+       "name": "Graphite",
+       "hex": "#5B5B5B"
+      }
+     ],
+     "fonts": "Anton\nInstrument Sans"
+    }
+   ]
+  },
+  {
+   "id": "vk-studio",
+   "file": "vk-studio.html",
+   "name": "VK Studio",
+   "kind": "Creative studio website",
+   "tags": [
+    "live"
+   ],
+   "year": "2026",
+   "scope": "Identity, website design, brand guide, launch film",
+   "link": "https://madebyvkstudio.vercel.app",
+   "lead": "A studio site I designed, built around one clear system.",
+   "about": "VK Studio is a creative studio in Lagos. I designed its site and identity with two neutrals, one lime and poster-sized type. Passes, receipts and photo prints give each page something physical to look at.",
+   "hidden": false,
+   "seoTitle": "VK Studio, creative studio website | K3ni",
+   "seoText": "A studio site and identity built around one clear system: two neutrals, one lime and poster-sized type.",
+   "peek": {
+    "src": "m/vk-3-brand-service.webp",
+    "alt": "Brand identity panel on the VK Studio website"
+   },
+   "peekShape": "wide",
+   "cover": {
+    "src": "m/vk-1-home.webp",
+    "alt": "VK Studio home page"
+   },
+   "coverRatio": "16/10",
+   "sections": [
+    {
+     "id": "vk--1",
+     "type": "idea",
+     "text": "Keep the frame black and white, and let one lime mark whatever matters most."
+    },
+    {
+     "id": "vk--2",
+     "type": "reel",
+     "heading": "The film",
+     "look": "wide",
+     "clips": [
+      {
+       "video": {
+        "src": "m/vk-studio-loop.mp4",
+        "poster": "m/film-vk-studio-poster-2.webp",
+        "full": "m/vk-studio-web.mp4"
+       },
+       "title": "VK Studio launch film",
+       "small": "One minute",
+       "button": "Play with sound"
+      }
+     ]
+    },
+    {
+     "id": "vk--3",
+     "type": "pics",
+     "items": [
+      {
+       "image": {
+        "src": "m/vk-2-archive.webp",
+        "alt": "Archive of work"
+       },
+       "caption": "Archive of work",
+       "place": [
+        1,
+        8,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/vk-4-receipt.webp",
+        "alt": "Services shown as a receipt"
+       },
+       "caption": "Services shown as a receipt",
+       "place": [
+        7,
+        6,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/vk-7-process.webp",
+        "alt": "Process cards"
+       },
+       "caption": "Process cards",
+       "place": [
+        1,
+        4,
+        12,
+        "pl"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/vk-3-brand-service.webp",
+        "alt": "Brand identity service panel"
+       },
+       "caption": "Brand identity service panel",
+       "place": [
+        3,
+        10,
+        0,
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vk--4",
+     "type": "guide",
+     "heading": "Brand guide",
+     "items": [
+      {
+       "image": {
+        "src": "m/vk-guide-1.webp",
+        "alt": "Brand guide: Cover"
+       },
+       "caption": "Cover"
+      },
+      {
+       "image": {
+        "src": "m/vk-guide-2.webp",
+        "alt": "Brand guide: The mark and the name"
+       },
+       "caption": "The mark and the name"
+      },
+      {
+       "image": {
+        "src": "m/vk-guide-3.webp",
+        "alt": "Brand guide: Black, white and one lime"
+       },
+       "caption": "Black, white and one lime"
+      },
+      {
+       "image": {
+        "src": "m/vk-guide-4.webp",
+        "alt": "Brand guide: Hanken Grotesk and JetBrains Mono"
+       },
+       "caption": "Hanken Grotesk and JetBrains Mono"
+      },
+      {
+       "image": {
+        "src": "m/vk-guide-5.webp",
+        "alt": "Brand guide: Bursts, passes and seals"
+       },
+       "caption": "Bursts, passes and seals"
+      },
+      {
+       "image": {
+        "src": "m/vk-guide-6.webp",
+        "alt": "Brand guide: Images and the site in use"
+       },
+       "caption": "Images and the site in use"
+      }
+     ],
+     "colours": [
+      {
+       "name": "Ink",
+       "hex": "#0D0D0D"
+      },
+      {
+       "name": "Bone",
+       "hex": "#EDEDE8"
+      },
+      {
+       "name": "Signal lime",
+       "hex": "#A1E510"
+      },
+      {
+       "name": "Paper",
+       "hex": "#F4F4F1"
+      },
+      {
+       "name": "Card",
+       "hex": "#171717"
+      },
+      {
+       "name": "Deep lime",
+       "hex": "#3E6B00"
+      }
+     ],
+     "fonts": "Hanken Grotesk\nJetBrains Mono"
+    }
+   ]
+  },
+  {
+   "id": "peelo",
+   "file": "peelo.html",
+   "name": "PEELO",
+   "kind": "Drinks brand",
+   "tags": [
+    "concept"
+   ],
+   "year": "2026",
+   "scope": "Naming and voice, can design, campaign images, website",
+   "link": "https://peelo-website.vercel.app",
+   "lead": "Concept. A sparkling botanical water brand in five flavours.",
+   "about": "PEELO is a concept drinks brand: sparkling botanical water in five flavours. Every can shares one layout, and each fruit brings its own colour. The website uses the same idea, with cans that float over soft colour.",
+   "hidden": false,
+   "seoTitle": "PEELO, drinks brand concept | K3ni",
+   "seoText": "A concept for a sparkling botanical water brand in five flavours: cans, campaign images, brand guide and website.",
+   "peek": {
+    "src": "m/peelo-3-glass.webp",
+    "alt": "Mango can beside a glass in hard light"
+   },
+   "peekShape": "tall",
+   "cover": {
+    "src": "m/peelo-1-lime-splash.webp",
+    "alt": "Lime Zest can in a splash of water"
+   },
+   "coverRatio": "16/9",
+   "sections": [
+    {
+     "id": "pee-1",
+     "type": "idea",
+     "text": "Each flavour owns one colour that fades into white, so the range reads at a glance."
+    },
+    {
+     "id": "pee-2",
+     "type": "reel",
+     "heading": "The website, moving",
+     "look": "inset",
+     "clips": [
+      {
+       "video": {
+        "src": "m/peelo-site-loop.mp4",
+        "poster": "m/film-peelo-site-poster-1.webp",
+        "full": "m/peelo-site-web.mp4"
+       },
+       "title": "The website, recorded",
+       "small": "20 seconds",
+       "button": "Play in full"
+      }
+     ]
+    },
+    {
+     "id": "pee-3",
+     "type": "pics",
+     "items": [
+      {
+       "image": {
+        "src": "m/peelo-2-lineup.webp",
+        "alt": "The five flavours"
+       },
+       "caption": "The five flavours",
+       "place": [
+        1,
+        6,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/peelo-3-glass.webp",
+        "alt": "Mango can with a glass"
+       },
+       "caption": "Mango can with a glass",
+       "place": [
+        9,
+        4,
+        30,
+        "pr"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/peelo-8-site-phone.webp",
+        "alt": "Website on a phone"
+       },
+       "caption": "Website on a phone",
+       "place": [
+        2,
+        2,
+        0,
+        "pl"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/peelo-4-spotlight.webp",
+        "alt": "The range under one light"
+       },
+       "caption": "The range under one light",
+       "place": [
+        6,
+        7,
+        0,
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pee-4",
+     "type": "guide",
+     "heading": "Brand guide",
+     "items": [
+      {
+       "image": {
+        "src": "m/peelo-guide-1.webp",
+        "alt": "Brand guide: Cover"
+       },
+       "caption": "Cover"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-2.webp",
+        "alt": "Brand guide: The wordmark on neutrals and flavour colours"
+       },
+       "caption": "The wordmark on neutrals and flavour colours"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-3.webp",
+        "alt": "Brand guide: White Peach and its three colours"
+       },
+       "caption": "White Peach and its three colours"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-4.webp",
+        "alt": "Brand guide: Base colours"
+       },
+       "caption": "Base colours"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-5.webp",
+        "alt": "Brand guide: Outfit for headlines, Inter for reading"
+       },
+       "caption": "Outfit for headlines, Inter for reading"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-6.webp",
+        "alt": "Brand guide: Four kinds of product image"
+       },
+       "caption": "Four kinds of product image"
+      },
+      {
+       "image": {
+        "src": "m/peelo-guide-7.webp",
+        "alt": "Brand guide: The site on desktop and phone"
+       },
+       "caption": "The site on desktop and phone"
+      }
+     ],
+     "colours": [
+      {
+       "name": "Cream",
+       "hex": "#FBF8F4"
+      },
+      {
+       "name": "Ink",
+       "hex": "#141414"
+      },
+      {
+       "name": "White Peach",
+       "hex": "#EE9E80"
+      },
+      {
+       "name": "Lime Zest",
+       "hex": "#E2D560"
+      },
+      {
+       "name": "Purple Grape",
+       "hex": "#9466C8"
+      },
+      {
+       "name": "Mango",
+       "hex": "#F0AE45"
+      },
+      {
+       "name": "Raspberry",
+       "hex": "#E2557A"
+      },
+      {
+       "name": "Sky, top",
+       "hex": "#2E4A55"
+      }
+     ],
+     "fonts": "Outfit\nInter"
+    }
+   ]
+  },
+  {
+   "id": "veylo",
+   "file": "veylo.html",
+   "name": "Veylo",
+   "kind": "Software brand and website",
+   "tags": [
+    "concept"
+   ],
+   "year": "",
+   "scope": "Brand identity, interface concept, website, two launch films",
+   "link": "https://veylo-hq.vercel.app",
+   "lead": "Concept. An AI operations manager for small creative agencies.",
+   "about": "Veylo is a concept for an AI operations manager. It reads client messages, suggests the next tasks and waits for approval. The brand uses open hills, soft light and plain words to make busy work feel calm.",
+   "hidden": false,
+   "seoTitle": "Veylo, software brand concept | K3ni",
+   "seoText": "A concept for an AI operations manager: brand identity, interface, website and two launch films.",
+   "peek": {
+    "src": "m/veylo-3-meadow.webp",
+    "alt": "Long grass on a hillside"
+   },
+   "peekShape": "tall",
+   "cover": {
+    "src": "m/veylo-2-hills.webp",
+    "alt": "Green hills under a soft morning sky"
+   },
+   "coverRatio": "16/9",
+   "sections": [
+    {
+     "id": "vey-1",
+     "type": "idea",
+     "text": "Give a noisy problem a quiet place: open land, one tidy panel and one decision at a time."
+    },
+    {
+     "id": "vey-2",
+     "type": "reel",
+     "heading": "Two films",
+     "look": "duo",
+     "clips": [
+      {
+       "video": {
+        "src": "m/veylo-launch-loop.mp4",
+        "poster": "m/film-veylo-launch-poster-1.webp",
+        "full": "m/veylo-launch-web.mp4"
+       },
+       "title": "Product launch film",
+       "small": "One minute",
+       "button": "Play with sound"
+      },
+      {
+       "video": {
+        "src": "m/veylo-film-loop.mp4",
+        "poster": "m/film-veylo-film-poster-2.webp",
+        "full": "m/veylo-film-web.mp4"
+       },
+       "title": "First film",
+       "small": "One minute",
+       "button": "Play with sound"
+      }
+     ]
+    },
+    {
+     "id": "vey-3",
+     "type": "pics",
+     "items": [
+      {
+       "image": {
+        "src": "m/veylo-1-site-home.webp",
+        "alt": "Website home page"
+       },
+       "caption": "Website home page",
+       "place": [
+        4,
+        9,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/veylo-3-meadow.webp",
+        "alt": "Brand image: meadow"
+       },
+       "caption": "Brand image: meadow",
+       "place": [
+        1,
+        5,
+        0,
+        ""
+       ]
+      },
+      {
+       "image": {
+        "src": "m/veylo-6-site-phone.webp",
+        "alt": "Website on a phone"
+       },
+       "caption": "Website on a phone",
+       "place": [
+        9,
+        2,
+        14,
+        "pr"
+       ]
+      },
+      {
+       "image": {
+        "src": "m/veylo-4-team.webp",
+        "alt": "Brand image: a team at work"
+       },
+       "caption": "Brand image: a team at work",
+       "place": [
+        5,
+        8,
+        0,
+        ""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vey-4",
+     "type": "guide",
+     "heading": "Brand guide",
+     "items": [
+      {
+       "image": {
+        "src": "m/veylo-guide-1.webp",
+        "alt": "Brand guide: Cover"
+       },
+       "caption": "Cover"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-2.webp",
+        "alt": "Brand guide: The wordmark and app icon"
+       },
+       "caption": "The wordmark and app icon"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-3.webp",
+        "alt": "Brand guide: Colours taken from the landscape"
+       },
+       "caption": "Colours taken from the landscape"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-4.webp",
+        "alt": "Brand guide: Instrument Serif and Geist"
+       },
+       "caption": "Instrument Serif and Geist"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-5.webp",
+        "alt": "Brand guide: Buttons, approvals and status"
+       },
+       "caption": "Buttons, approvals and status"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-6.webp",
+        "alt": "Brand guide: The site on desktop and phone"
+       },
+       "caption": "The site on desktop and phone"
+      },
+      {
+       "image": {
+        "src": "m/veylo-guide-7.webp",
+        "alt": "Brand guide: The wordmark at full width"
+       },
+       "caption": "The wordmark at full width"
+      }
+     ],
+     "colours": [
+      {
+       "name": "Cloud White",
+       "hex": "#F7F8F4"
+      },
+      {
+       "name": "Forest Ink",
+       "hex": "#14271D"
+      },
+      {
+       "name": "Meadow",
+       "hex": "#78954A"
+      },
+      {
+       "name": "Fresh Growth",
+       "hex": "#DCEBBA"
+      },
+      {
+       "name": "Open Sky",
+       "hex": "#C5DFE7"
+      },
+      {
+       "name": "Mist",
+       "hex": "#EEF2E8"
+      },
+      {
+       "name": "Carbon",
+       "hex": "#141614"
+      }
+     ],
+     "fonts": "Instrument Serif\nGeist"
+    }
+   ]
+  }
+ ],
+ "home": [
+  {
+   "id": "h-hero",
+   "type": "hero",
+   "title": "K3ni makes\nbrands move",
+   "note": "I’m Kenny. I design brands, websites and motion.",
+   "image": {
+    "src": "m/hero-poppies.webp",
+    "alt": "Red poppies with papery petals"
+   }
+  },
+  {
+   "id": "h-say",
+   "type": "say",
+   "text": "A brand is met in pieces. A logo first, then a page, then ten seconds of film. I design all of them from one idea, so each piece feels like the same place."
+  },
+  {
+   "id": "h-work",
+   "type": "work",
+   "heading": "Selected work",
+   "filter": true,
+   "shots": [
+    {
+     "project": "scirylym",
+     "image": {
+      "src": "m/scirylym-1-side.webp",
+      "alt": "Bone hoodie worn, seen from the side"
+     }
+    },
+    {
+     "project": "peelo",
+     "image": {
+      "src": "m/peelo-2-lineup.webp",
+      "alt": "Five cans in five flavour colours on wet rock"
+     }
+    },
+    {
+     "project": "veylo",
+     "image": {
+      "src": "m/veylo-5-mist.webp",
+      "alt": "Morning mist between green hills"
+     }
+    },
+    {
+     "project": "vk-studio",
+     "image": {
+      "src": "m/vk-1-home.webp",
+      "alt": "VK Studio home page in black and lime"
+     }
+    }
+   ]
+  },
+  {
+   "id": "h-films",
+   "type": "films",
+   "word1": "Brand",
+   "word2": "films",
+   "video": {
+    "src": "m/k3ni-intro-loop.mp4",
+    "poster": "m/film-k3ni-intro-poster.webp",
+    "full": "m/k3ni-intro-web.mp4"
+   },
+   "label": "K3ni introduction film",
+   "button": "Play with sound",
+   "strip": [
+    {
+     "project": "scirylym",
+     "video": {
+      "src": "m/scirylym-loop.mp4",
+      "poster": "m/film-scirylym-poster-1.webp"
+     },
+     "caption": "Launch film"
+    },
+    {
+     "project": "vk-studio",
+     "video": {
+      "src": "m/vk-studio-loop.mp4",
+      "poster": "m/film-vk-studio-poster-1.webp"
+     },
+     "caption": "Launch film"
+    },
+    {
+     "project": "peelo",
+     "video": {
+      "src": "m/peelo-site-loop.mp4",
+      "poster": "m/film-peelo-site-poster-1.webp"
+     },
+     "caption": "The website, recorded"
+    },
+    {
+     "project": "veylo",
+     "video": {
+      "src": "m/veylo-launch-loop.mp4",
+      "poster": "m/film-veylo-launch-poster-1.webp"
+     },
+     "caption": "Launch film"
+    },
+    {
+     "project": "veylo",
+     "video": {
+      "src": "m/veylo-film-loop.mp4",
+      "poster": "m/film-veylo-film-poster-2.webp"
+     },
+     "caption": "First film"
+    }
+   ]
+  },
+  {
+   "id": "h-does",
+   "type": "does",
+   "heading": "What I do",
+   "items": [
+    {
+     "title": "Branding",
+     "text": "Logo, colour, type and a guide that explains them."
+    },
+    {
+     "title": "Websites",
+     "text": "Pages and shops that are clear on the first screen."
+    },
+    {
+     "title": "Motion",
+     "text": "Short launch films and moving graphics."
+    },
+    {
+     "title": "Graphic design",
+     "text": "Posters, social posts and campaign images."
+    }
+   ]
+  },
+  {
+   "id": "h-contact",
+   "type": "contact",
+   "title": "Make yours\nmove",
+   "note": "Tell me what you are making. A few quick questions get us started.",
+   "button": "Start a project",
+   "reply": "WhatsApp or email. I reply within one business day."
+  }
+ ],
+ "contact": {
+  "title": "What’s your\nmove?",
+  "note": "Answer a few quick questions. They become a message you can send me on WhatsApp or by email, and I reply within one business day.",
+  "faqHeading": "Questions before we start",
+  "faq": [
+   {
+    "q": "How much does a project cost?",
+    "a": "Every project is quoted after a short call, because a launch site and a full product are very different jobs. Pick a budget range in the form and I’ll tell you honestly what it can cover."
+   },
+   {
+    "q": "How long does it take?",
+    "a": "Most launch sites take 2 to 4 weeks from first call to going live. Product design work depends on scope; you’ll get a timeline with the quote."
+   },
+   {
+    "q": "What do you need from me to start?",
+    "a": "A short brief or a voice note: what you're building, who it's for, any brand assets you have and examples of sites you like. I’ll guide you through the rest."
+   },
+   {
+    "q": "Do you also build the site, or only design it?",
+    "a": "Both. I design it and build the working frontend, then deploy it so you get a live link, not just design files."
+   },
+   {
+    "q": "How many rounds of changes do I get?",
+    "a": "Feedback happens at set checkpoints in the process, so changes are planned in rather than counted. Big changes in direction are discussed openly before they happen."
+   },
+   {
+    "q": "Do you work with clients outside Nigeria?",
+    "a": "Yes. I work remotely with clients anywhere, over WhatsApp, email and video calls."
+   }
+  ],
+  "foot": "Prefer to write directly?"
+ },
+ "media": {
+  "m/scirylym-3-smyl-bone.webp": {
+   "w": 1400,
+   "h": 1867,
+   "kb": 72,
+   "alt": "Bone hoodie from the back, with black patchwork"
+  },
+  "m/scirylym-6-embroidery.webp": {
+   "w": 1400,
+   "h": 1050,
+   "kb": 231,
+   "alt": "The SCIRYLYM wordmark stitched on bone fleece",
+   "small": "m/scirylym-6-embroidery-720.webp"
+  },
+  "m/film-scirylym-poster-1.webp": {
+   "w": 1000,
+   "h": 1778,
+   "kb": 53,
+   "alt": "",
+   "poster": 1
+  },
+  "m/scirylym-loop.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 601,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-scirylym-poster-1.webp"
+  },
+  "m/scirylym-web.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 4552,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-scirylym-poster-1.webp"
+  },
+  "m/scirylym-1-side.webp": {
+   "w": 1400,
+   "h": 1866,
+   "kb": 149,
+   "alt": "SMYL hoodie in bone, side view",
+   "small": "m/scirylym-1-side-720.webp"
+  },
+  "m/scirylym-2-smyl-black.webp": {
+   "w": 1400,
+   "h": 1750,
+   "kb": 110,
+   "alt": "SMYL hoodie in black, back",
+   "small": "m/scirylym-2-smyl-black-720.webp"
+  },
+  "m/scirylym-4-full-look.webp": {
+   "w": 1400,
+   "h": 2100,
+   "kb": 60,
+   "alt": "Core hoodie in black, full look"
+  },
+  "m/scirylym-7-site-home.webp": {
+   "w": 1400,
+   "h": 875,
+   "kb": 36,
+   "alt": "Shop home page"
+  },
+  "m/scirylym-guide-1.webp": {
+   "w": 1200,
+   "h": 768,
+   "kb": 29,
+   "alt": "Brand guide: Cover"
+  },
+  "m/scirylym-guide-2.webp": {
+   "w": 1200,
+   "h": 578,
+   "kb": 18,
+   "alt": "Brand guide: The wordmark, black and white"
+  },
+  "m/scirylym-guide-3.webp": {
+   "w": 1200,
+   "h": 1234,
+   "kb": 45,
+   "alt": "Brand guide: Interface neutrals and fabric colours"
+  },
+  "m/scirylym-guide-4.webp": {
+   "w": 1200,
+   "h": 1148,
+   "kb": 40,
+   "alt": "Brand guide: Anton for headlines, Instrument Sans for the rest"
+  },
+  "m/scirylym-guide-5.webp": {
+   "w": 1200,
+   "h": 833,
+   "kb": 47,
+   "alt": "Brand guide: How the clothes are shown"
+  },
+  "m/scirylym-guide-6.webp": {
+   "w": 1200,
+   "h": 844,
+   "kb": 43,
+   "alt": "Brand guide: The idea: quiet front, loud back"
+  },
+  "m/scirylym-guide-7.webp": {
+   "w": 1200,
+   "h": 568,
+   "kb": 10,
+   "alt": "Brand guide: The wordmark at full width"
+  },
+  "m/vk-3-brand-service.webp": {
+   "w": 1600,
+   "h": 1000,
+   "kb": 85,
+   "alt": "Brand identity panel on the VK Studio website"
+  },
+  "m/vk-1-home.webp": {
+   "w": 1600,
+   "h": 1000,
+   "kb": 40,
+   "alt": "VK Studio home page"
+  },
+  "m/film-vk-studio-poster-2.webp": {
+   "w": 1280,
+   "h": 720,
+   "kb": 40,
+   "alt": "",
+   "poster": 1
+  },
+  "m/vk-studio-loop.mp4": {
+   "w": 960,
+   "h": 540,
+   "kb": 377,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-vk-studio-poster-2.webp"
+  },
+  "m/vk-studio-web.mp4": {
+   "w": 960,
+   "h": 540,
+   "kb": 5664,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-vk-studio-poster-2.webp"
+  },
+  "m/vk-2-archive.webp": {
+   "w": 1600,
+   "h": 1000,
+   "kb": 58,
+   "alt": "Archive of work"
+  },
+  "m/vk-4-receipt.webp": {
+   "w": 1600,
+   "h": 1000,
+   "kb": 59,
+   "alt": "Services shown as a receipt"
+  },
+  "m/vk-7-process.webp": {
+   "w": 1600,
+   "h": 1000,
+   "kb": 43,
+   "alt": "Process cards"
+  },
+  "m/vk-guide-1.webp": {
+   "w": 1200,
+   "h": 682,
+   "kb": 27,
+   "alt": "Brand guide: Cover"
+  },
+  "m/vk-guide-2.webp": {
+   "w": 1200,
+   "h": 1137,
+   "kb": 46,
+   "alt": "Brand guide: The mark and the name"
+  },
+  "m/vk-guide-3.webp": {
+   "w": 1200,
+   "h": 828,
+   "kb": 36,
+   "alt": "Brand guide: Black, white and one lime"
+  },
+  "m/vk-guide-4.webp": {
+   "w": 1200,
+   "h": 911,
+   "kb": 42,
+   "alt": "Brand guide: Hanken Grotesk and JetBrains Mono"
+  },
+  "m/vk-guide-5.webp": {
+   "w": 1200,
+   "h": 811,
+   "kb": 36,
+   "alt": "Brand guide: Bursts, passes and seals"
+  },
+  "m/vk-guide-6.webp": {
+   "w": 1200,
+   "h": 1289,
+   "kb": 83,
+   "alt": "Brand guide: Images and the site in use"
+  },
+  "m/peelo-3-glass.webp": {
+   "w": 1400,
+   "h": 1738,
+   "kb": 94,
+   "alt": "Mango can beside a glass in hard light",
+   "small": "m/peelo-3-glass-720.webp"
+  },
+  "m/peelo-1-lime-splash.webp": {
+   "w": 1400,
+   "h": 782,
+   "kb": 53,
+   "alt": "Lime Zest can in a splash of water"
+  },
+  "m/film-peelo-site-poster-1.webp": {
+   "w": 1280,
+   "h": 800,
+   "kb": 26,
+   "alt": "",
+   "poster": 1
+  },
+  "m/peelo-site-loop.mp4": {
+   "w": 960,
+   "h": 600,
+   "kb": 300,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-peelo-site-poster-1.webp"
+  },
+  "m/peelo-site-web.mp4": {
+   "w": 960,
+   "h": 600,
+   "kb": 806,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-peelo-site-poster-1.webp"
+  },
+  "m/peelo-2-lineup.webp": {
+   "w": 1344,
+   "h": 1800,
+   "kb": 158,
+   "alt": "The five flavours",
+   "small": "m/peelo-2-lineup-720.webp"
+  },
+  "m/peelo-8-site-phone.webp": {
+   "w": 780,
+   "h": 1688,
+   "kb": 29,
+   "alt": "Website on a phone"
+  },
+  "m/peelo-4-spotlight.webp": {
+   "w": 1289,
+   "h": 1600,
+   "kb": 38,
+   "alt": "The range under one light"
+  },
+  "m/peelo-guide-1.webp": {
+   "w": 1200,
+   "h": 752,
+   "kb": 28,
+   "alt": "Brand guide: Cover"
+  },
+  "m/peelo-guide-2.webp": {
+   "w": 1200,
+   "h": 563,
+   "kb": 18,
+   "alt": "Brand guide: The wordmark on neutrals and flavour colours"
+  },
+  "m/peelo-guide-3.webp": {
+   "w": 1200,
+   "h": 833,
+   "kb": 33,
+   "alt": "Brand guide: White Peach and its three colours"
+  },
+  "m/peelo-guide-4.webp": {
+   "w": 1200,
+   "h": 797,
+   "kb": 25,
+   "alt": "Brand guide: Base colours"
+  },
+  "m/peelo-guide-5.webp": {
+   "w": 1200,
+   "h": 818,
+   "kb": 33,
+   "alt": "Brand guide: Outfit for headlines, Inter for reading"
+  },
+  "m/peelo-guide-6.webp": {
+   "w": 1200,
+   "h": 1118,
+   "kb": 73,
+   "alt": "Brand guide: Four kinds of product image"
+  },
+  "m/peelo-guide-7.webp": {
+   "w": 1200,
+   "h": 510,
+   "kb": 20,
+   "alt": "Brand guide: The site on desktop and phone"
+  },
+  "m/veylo-3-meadow.webp": {
+   "w": 1400,
+   "h": 1738,
+   "kb": 231,
+   "alt": "Long grass on a hillside",
+   "small": "m/veylo-3-meadow-720.webp"
+  },
+  "m/veylo-2-hills.webp": {
+   "w": 1400,
+   "h": 782,
+   "kb": 80,
+   "alt": "Green hills under a soft morning sky"
+  },
+  "m/film-veylo-launch-poster-1.webp": {
+   "w": 1000,
+   "h": 1778,
+   "kb": 81,
+   "alt": "",
+   "poster": 1
+  },
+  "m/veylo-launch-loop.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 567,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-veylo-launch-poster-1.webp"
+  },
+  "m/veylo-launch-web.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 5480,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-veylo-launch-poster-1.webp"
+  },
+  "m/film-veylo-film-poster-2.webp": {
+   "w": 1000,
+   "h": 1778,
+   "kb": 149,
+   "alt": "",
+   "poster": 1
+  },
+  "m/veylo-film-loop.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 340,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-veylo-film-poster-2.webp"
+  },
+  "m/veylo-film-web.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 4905,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-veylo-film-poster-2.webp"
+  },
+  "m/veylo-1-site-home.webp": {
+   "w": 1400,
+   "h": 875,
+   "kb": 58,
+   "alt": "Website home page"
+  },
+  "m/veylo-6-site-phone.webp": {
+   "w": 780,
+   "h": 1688,
+   "kb": 68,
+   "alt": "Website on a phone"
+  },
+  "m/veylo-4-team.webp": {
+   "w": 1400,
+   "h": 1045,
+   "kb": 102,
+   "alt": "Brand image: a team at work",
+   "small": "m/veylo-4-team-720.webp"
+  },
+  "m/veylo-guide-1.webp": {
+   "w": 1200,
+   "h": 920,
+   "kb": 62,
+   "alt": "Brand guide: Cover"
+  },
+  "m/veylo-guide-2.webp": {
+   "w": 1200,
+   "h": 698,
+   "kb": 28,
+   "alt": "Brand guide: The wordmark and app icon"
+  },
+  "m/veylo-guide-3.webp": {
+   "w": 1200,
+   "h": 836,
+   "kb": 38,
+   "alt": "Brand guide: Colours taken from the landscape"
+  },
+  "m/veylo-guide-4.webp": {
+   "w": 1200,
+   "h": 854,
+   "kb": 46,
+   "alt": "Brand guide: Instrument Serif and Geist"
+  },
+  "m/veylo-guide-5.webp": {
+   "w": 1200,
+   "h": 546,
+   "kb": 24,
+   "alt": "Brand guide: Buttons, approvals and status"
+  },
+  "m/veylo-guide-6.webp": {
+   "w": 1200,
+   "h": 608,
+   "kb": 43,
+   "alt": "Brand guide: The site on desktop and phone"
+  },
+  "m/veylo-guide-7.webp": {
+   "w": 1200,
+   "h": 496,
+   "kb": 9,
+   "alt": "Brand guide: The wordmark at full width"
+  },
+  "m/veylo-5-mist.webp": {
+   "w": 1400,
+   "h": 782,
+   "kb": 24,
+   "alt": "Morning mist between green hills"
+  },
+  "m/film-vk-studio-poster-1.webp": {
+   "w": 1280,
+   "h": 720,
+   "kb": 28,
+   "alt": "",
+   "poster": 1
+  },
+  "m/film-k3ni-intro-poster.webp": {
+   "w": 540,
+   "h": 960,
+   "kb": 10,
+   "alt": "",
+   "poster": 1
+  },
+  "m/k3ni-intro-loop.mp4": {
+   "w": 540,
+   "h": 960,
+   "kb": 2286,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-k3ni-intro-poster.webp"
+  },
+  "m/k3ni-intro-web.mp4": {
+   "w": 720,
+   "h": 1280,
+   "kb": 3253,
+   "alt": "",
+   "video": 1,
+   "poster": "m/film-k3ni-intro-poster.webp"
+  },
+  "m/share.jpg": {
+   "w": 1200,
+   "h": 630,
+   "kb": 77,
+   "alt": ""
+  },
+  "m/hero-poppies.webp": {
+   "w": 1600,
+   "h": 1264,
+   "kb": 78,
+   "alt": "Red poppies with papery petals"
+  }
+ }
+}

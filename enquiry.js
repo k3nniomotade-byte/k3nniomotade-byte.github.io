@@ -1,7 +1,8 @@
 /* K3ni guided enquiry: a few quick questions, turned into a message the client sends on WhatsApp or by email. */
 {
-const WHATSAPP = "2347089609891";
-const EMAIL = "k3nnyj3ns@gmail.com";
+const PHONE = document.body.dataset.whatsapp || "+234 708 960 9891";
+const WHATSAPP = PHONE.replace(/\D/g, "");
+const EMAIL = document.body.dataset.email || "k3nnyj3ns@gmail.com";
 
 const mount = document.getElementById('enquiry');
 if (mount) {
@@ -109,7 +110,7 @@ const render = (dir = 0) => {
       ${last ? `<a class="eq-go" id="eq-send" href="${esc(link())}" target="_blank" rel="noopener">${st.via === 'wa' ? 'Open WhatsApp' : 'Open email'}</a>`
              : `<button type="button" class="eq-go${valid() ? '' : ' off'}" data-go="1" aria-disabled="${!valid()}">Continue</button>`}
     </div>
-    ${last ? `<div class="eq-after"><button type="button" class="eq-link" id="eq-copy">Copy message</button><button type="button" class="eq-link" id="eq-reset">Start over</button><span class="note">Or write to <a href="mailto:${EMAIL}">${EMAIL}</a> / <a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">+234 708 960 9891</a></span></div>` : ''}`;
+    ${last ? `<div class="eq-after"><button type="button" class="eq-link" id="eq-copy">Copy message</button><button type="button" class="eq-link" id="eq-reset">Start over</button><span class="note">Or write to <a href="mailto:${EMAIL}">${EMAIL}</a> / <a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">${PHONE}</a></span></div>` : ''}`;
   if (dir) { const h = mount.querySelector('.eq-q'); h && h.focus({ preventScroll: true }); }
 };
 const refreshNav = () => {

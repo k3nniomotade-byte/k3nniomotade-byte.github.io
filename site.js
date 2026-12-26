@@ -43,7 +43,7 @@
   $$('.play').forEach(b => on(b, 'click', () => {
     const v = $('video', b.closest('.clip')); if (!v) return;
     full.forEach(o => o.pause());
-    full.add(v); v.pause(); v.src = b.dataset.full; v.loop = false; v.muted = false; v.controls = true;
+    full.add(v); const st = b.closest('.stage'); if (st) st.classList.add('is-playing'); v.pause(); v.src = b.dataset.full; v.loop = false; v.muted = false; v.controls = true;
     b.style.visibility = 'hidden'; const p = v.play(); if (p) p.catch(() => {}); v.focus();
   }));
 
@@ -53,6 +53,20 @@
       if (e.isIntersecting) { v.muted = true; const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
     }), { rootMargin: '10% 0px' });
     $$('video').forEach(v => vio.observe(v)); off.push(() => { vio.disconnect(); $$('video').forEach(v => v.pause()); });
+  }
+
+  // ---- the film in the kite: the space beside it takes the colour of the film's own edges
+  const side = $('.win-side'), sideFilm = $('.solo-film video');
+  if (side && sideFilm) {
+    const g = side.getContext('2d'); let queued = false;
+    const paint = () => {
+      queued = false; const w = sideFilm.videoWidth, h = sideFilm.videoHeight; if (!w) return;
+      // a wide screen shows space left and right, a tall phone shows it above and below
+      const tall = innerWidth / innerHeight < w / h, cw = tall ? 1 : 2; if (side.width !== cw) { side.width = cw; side.height = tall ? 2 : 1; }
+      try { if (tall) { g.drawImage(sideFilm, 0, 2, w, 4, 0, 0, 1, 1); g.drawImage(sideFilm, 0, h - 6, w, 4, 0, 1, 1, 1); } else { g.drawImage(sideFilm, 2, 0, 4, h, 0, 0, 1, 1); g.drawImage(sideFilm, w - 6, 0, 4, h, 1, 0, 1, 1); } } catch (e) {}
+    };
+    const next = () => { if (dead || queued) return; queued = true; if (sideFilm.requestVideoFrameCallback) sideFilm.requestVideoFrameCallback(() => { paint(); if (!sideFilm.paused) next(); }); else frame(() => { paint(); if (!sideFilm.paused) next(); }); };
+    ['play', 'playing', 'seeked', 'loadeddata'].forEach(e => on(sideFilm, e, next));
   }
 
   // ---- nav: leaves on the way down, returns on the way up
@@ -113,7 +127,7 @@
   // ---- everything that follows the scroll
   let kick = () => {};
   if (live) {
-    const page = $('main'), pin = $('.pin'), win = $('.win'), winRed = $('.win-red'), contact = $('.contact'), field = $('.field'), lit = $('.lit');
+    const page = $('main'), pin = $('.pin'), stage = $('.stage'), win = $('.win'), winRed = $('.win-red'), contact = $('.contact'), field = $('.field'), lit = $('.lit');
     let lits = [];
     if (lit) {
       const text = lit.textContent; lit.textContent = '';
@@ -149,6 +163,7 @@
         const r0 = Math.min(W, H) * .045, r1 = (W + H) / 2 + 2;
         win.style.clipPath = p >= 1 ? 'none' : dia(W / 2, H / 2, mix(r0, r1, q), 0);
         winRed.style.opacity = (1 - seg(p, .16, .42)).toFixed(3);
+        stage.classList.toggle('is-open', p > .9);
       }
       if (contact) {
         // it grows as tall as the red section showing, then spills over the whole field
