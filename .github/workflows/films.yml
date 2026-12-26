@@ -1,0 +1,19 @@
+name: add films
+on: {push: {branches: [main], paths: [.github/workflows/films.yml]}}
+permissions: {contents: write}
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for n in scirylym veylo-film veylo-launch vk-studio; do curl -fsSL "https://k3ni-portfolio.vercel.app/m/$n-web.mp4" -o "m/$n-web.mp4"; done
+          sha256sum -c <<'EOF'
+          41005c1f81f372c234e7eb0308f5c5df1f6874f46cb1f68a15481287d0911d89  m/scirylym-web.mp4
+          835a5c8fb354a932139a21fa39f5ab37cd3ff255466e113455da65cf76a0017b  m/veylo-film-web.mp4
+          2c952804afb60877e2dcfe14e03a7a88416b7aeb0cb011a32005729c208d8bd3  m/veylo-launch-web.mp4
+          ec3cfca3c0ffe2a29b4f9eceb6b771c280aaf82862f96d6744b641b6d2e73100  m/vk-studio-web.mp4
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add m && git commit -m "Add the four full films" && git push
